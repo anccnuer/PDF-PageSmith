@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PDF 图文排版助手",
+  "version": "1.2.0",
+  "description": "优化浏览器打印/PDF 导出时的图文排版，防图片截断，屏蔽页面元素，并提供全自动杂志画册排版。",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PDF 图文排版助手"
+  }
+}

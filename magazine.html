@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>杂志画册 — PDF 图文排版助手</title>
+  <link rel="stylesheet" href="magazine.css">
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-brand">
+      <span class="brand-logo">PDF</span>
+      <div>
+        <h1>杂志画册</h1>
+        <p id="sourceInfo">正在连接源页面…</p>
+      </div>
+    </div>
+    <div class="toolbar-actions">
+      <span class="status" id="statusText">准备中</span>
+      <button class="btn btn-primary" id="exportBtn" disabled>导出 PDF</button>
+    </div>
+  </div>
+
+  <div class="progress-wrap" id="progressWrap">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-text" id="progressText">0%</span>
+  </div>
+
+  <main class="stage" id="stage">
+    <div class="empty" id="emptyState">正在同步正文照片…</div>
+    <div class="spreads" id="spreads"></div>
+  </main>
+
+  <script src="magazine.js"></script>
+</body>
+</html>

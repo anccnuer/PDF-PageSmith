@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF 图文排版助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-root">
+    <header class="header">
+      <div class="header-title">
+        <span class="logo">PDF</span>
+        <div>
+          <h1>PDF 图文排版助手</h1>
+          <p>让图片完整落在每一页</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="section">
+        <div class="section-head">
+          <h2>排版策略</h2>
+        </div>
+        <div class="strategy-static">
+          <span class="strategy-name">智能防截断</span>
+          <span class="strategy-desc">图片不跨页，保持原图文流（默认启用）</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>全局参数</h2>
+        </div>
+        <div class="param-row">
+          <label for="marginRange">页边距</label>
+          <input type="range" id="marginRange" min="0" max="25" step="1" value="12">
+          <output id="marginValue">12 mm</output>
+        </div>
+        <div class="param-row">
+          <label for="heightRatioRange">图片高度占比</label>
+          <input type="range" id="heightRatioRange" min="50" max="100" step="1" value="90">
+          <output id="heightRatioValue">90%</output>
+        </div>
+        <div class="param-row">
+          <label for="zoomRange">整体缩放</label>
+          <input type="range" id="zoomRange" min="50" max="125" step="1" value="100">
+          <output id="zoomValue">100%</output>
+        </div>
+        <div class="toggle-row">
+          <label class="toggle">
+            <input type="checkbox" id="forceLoadCheck" checked>
+            <span>强制加载懒加载图片</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="hideChromeCheck">
+            <span>隐藏站点导航/页脚</span>
+          </label>
+        </div>
+      </section>
+
+      <div class="status-bar" id="statusBar">尚未应用排版设置</div>
+
+      <section class="section actions-section">
+        <div class="action-grid">
+          <button class="btn btn-primary" id="applyBtn">应用到页面</button>
+          <button class="btn btn-exclude" id="blockElementsBtn">屏蔽页面元素</button>
+          <button class="btn" id="manualBtn">手动调整</button>
+          <button class="btn" id="printBtn">导出 PDF</button>
+          <button class="btn" id="resetBtn">重置</button>
+        </div>
+        <button class="btn btn-magazine" id="magazineBtn">✎ 杂志画册 · 全自动排版</button>
+      </section>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
